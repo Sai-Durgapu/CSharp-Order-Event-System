@@ -1,6 +1,6 @@
 # CSharp Order Event System
 # Added notification services.
-# ## Final Version
+# ## Final Version.
 This project is a simple Order Processing System created using C# console application.
 
 When an order is placed, the system sends:

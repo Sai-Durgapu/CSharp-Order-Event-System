@@ -1,5 +1,5 @@
 # CSharp Order Event System
-# Added notification services
+# Added notification services.
 # ## Final Version
 This project is a simple Order Processing System created using C# console application.
 
